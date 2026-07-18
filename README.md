@@ -536,21 +536,6 @@ This project was completed as part of an **AWS DevOps Internship**.
 
 I sincerely thank my teammates, mentors, and the internship organizers for their guidance and collaboration throughout the project.
 
----
-
-# 👤 Author
-
-<div align="center">
-
-## Sai Sandeep Gedela
-
-**B.Tech – Computer Science & Engineering**
-
-**AWS DevOps Intern**
-
-📍 Andhra University
-
-</div>
 
 ### 🌐 Connect with Me
 
@@ -664,24 +649,6 @@ for providing the learning resources and platform that made this project possibl
 🤝 Contributions are appreciated.
 
 ---
-
-<div align="center">
-
-## 🚀 Thank You for Visiting!
-
-If you found this repository useful,
-
-⭐ Star the repository
-
-🍴 Fork it
-
-📢 Share it
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:232F3E,50:1E90FF,100:56A8FF&section=footer"/>
-
-</div>
 
 <div align="center">
 
