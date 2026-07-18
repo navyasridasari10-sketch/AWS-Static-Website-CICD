@@ -554,8 +554,7 @@ I sincerely thank my teammates, mentors, and the internship organizers for their
 
 ### 🌐 Connect with Me
 
-- **GitHub:** https://github.com/saisandeepgedela18
-- **LinkedIn:** https://www.linkedin.com/in/sai-sandeep-gedela
+- **GitHub:** https://github.com/navyasridasari10-sketch/AWS-Static-Website-CICD
 
 ---
 # 📈 Project Metrics
@@ -680,19 +679,9 @@ If you found this repository useful,
 
 ---
 
-### Built with ❤️ by Sai Sandeep Gedela
-
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:232F3E,50:1E90FF,100:56A8FF&section=footer"/>
 
 </div>
-
-# 📄 License
-
-This project is licensed under the **MIT License**.
-
-It is intended for educational, learning, and portfolio purposes.
-
----
 
 <div align="center">
 
@@ -709,8 +698,6 @@ If you found this project helpful,
 ---
 
 ### 🚀 Thank you for visiting!
-
-**Made with ❤️ by Sai Sandeep Gedela**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:232F3E,50:1E90FF,100:56A8FF&height=120&section=footer"/>
 
